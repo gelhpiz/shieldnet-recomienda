@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blindaje Digital en 1 tarde — Guía de ciberseguridad personal | ShieldNet</title>
+<meta name="description" content="Guía PDF en español: protege tu correo, tus redes, tu móvil y tu dinero en 10 pasos con checklists. Por ShieldNet Security.">
+<meta property="og:title" content="Blindaje Digital en 1 tarde — ShieldNet Security">
+<meta property="og:description" content="10 pasos con checklists para que no te hackeen las cuentas. PDF en español.">
+<style>
+:root{--bg:#0b1220;--card:#121b2e;--txt:#e6edf7;--mut:#9fb0c8;--acc:#22d3ee}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+.wrap{max-width:720px;margin:0 auto;padding:36px 20px 60px}
+.tag{color:var(--acc);letter-spacing:.14em;font-size:.8rem;font-weight:700}
+h1{font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;margin:10px 0 12px}h1 span{color:var(--acc)}
+h2{font-size:1.3rem;margin:34px 0 8px}
+p,li{color:var(--mut)}
+.card{background:var(--card);border:1px solid #1d2a44;border-radius:14px;padding:18px 20px;margin:16px 0}
+ul.ok{list-style:none;padding:0}ul.ok li{padding-left:28px;position:relative;margin:8px 0}ul.ok li:before{content:"✔";position:absolute;left:0;color:var(--acc);font-weight:700}
+.buy{display:block;text-align:center;background:var(--acc);color:#04202a;font-weight:800;font-size:1.15rem;padding:16px;border-radius:12px;text-decoration:none;margin:18px 0 6px}
+.buy:hover{filter:brightness(1.1)}
+.buy.off{background:#33415c;color:#cbd5e1;pointer-events:none}
+.price{font-size:2rem;font-weight:800;color:var(--txt)}.price s{font-size:1.1rem;color:#7d8da6;font-weight:400;margin-left:8px}
+.note{font-size:.85rem;color:#7d8da6;text-align:center}
+.small{font-size:.82rem;color:#7d8da6;margin-top:40px}
+a{color:var(--acc)}
+details{background:var(--card);border:1px solid #1d2a44;border-radius:10px;padding:12px 16px;margin:10px 0}summary{cursor:pointer;font-weight:600}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="tag">SHIELDNET SECURITY · GUÍA PDF</div>
+  <h1>Blindaje Digital <span>en 1 tarde</span></h1>
+  <p>La mayoría de las cuentas hackeadas no caen por un genio de la informática, sino por una contraseña repetida, un código de WhatsApp que alguien te pide "por error" o un enlace falso. Esta guía cierra esas puertas en 10 pasos, con checklists para ir marcando.</p>
+
+  <div class="card">
+    <div class="price">4,99 US$ <s>9,99 US$</s></div>
+    <p style="margin:4px 0 0">Precio de lanzamiento · PDF de 12 páginas en español · descarga inmediata</p>
+    <a id="comprar" class="buy" href="#">Quiero blindar mis cuentas →</a>
+    <p class="note" id="nota">Pago seguro con PayPal o tarjeta. Recibes el PDF al momento en tu correo.</p>
+  </div>
+
+  <h2>Qué aprendes</h2>
+  <ul class="ok">
+    <li>Proteger tu correo, la llave maestra de todas tus cuentas.</li>
+    <li>Dejar de repetir contraseñas con un gestor gratuito (sin pagar nada).</li>
+    <li>Activar la verificación en dos pasos en Gmail, Instagram, TikTok y WhatsApp.</li>
+    <li>Detectar estafas por SMS, WhatsApp, llamadas con voz clonada y deepfakes.</li>
+    <li>Asegurar el móvil, la Wi-Fi pública y el router de casa.</li>
+    <li>Hacer copias de seguridad que te salven de un robo o de un ransomware.</li>
+    <li>Comprar online sin sustos y un <strong>plan de emergencia</strong> por si ya te han hackeado.</li>
+  </ul>
+
+  <h2>Para quién es</h2>
+  <p>Para estudiantes y para cualquiera que use redes sociales y banca en el móvil y quiera dormir tranquilo. No hace falta saber nada de informática: cada paso dice exactamente dónde tocar.</p>
+
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Tengo que comprar programas?</summary><p>No. Todo lo que recomienda la guía tiene una opción gratuita.</p></details>
+  <details><summary>¿Cómo la recibo?</summary><p>Al pagar se descarga al instante y te llega también a tu correo.</p></details>
+  <details><summary>¿Y si no me sirve?</summary><p>Escríbeme en los 14 días siguientes a la compra y te devuelvo el dinero.</p></details>
+
+  <p class="small">Creado por <a href="https://www.youtube.com/@ShieldNetSecurity">ShieldNet Security</a> · contenido educativo de ciberseguridad defensiva. · <a href="../">Más recursos</a></p>
+</main>
+<script>
+// Enlace de compra (Payhip). Mientras esté vacío, el botón se muestra como "próximamente".
+var ENLACE_COMPRA = "";
+var b = document.getElementById("comprar");
+if (ENLACE_COMPRA) { b.href = ENLACE_COMPRA; }
+else { b.className = "buy off"; b.textContent = "Disponible muy pronto"; document.getElementById("nota").textContent = "Estamos terminando de activar el pago. Vuelve en unas horas."; }
+</script>
+</body>
+</html>
