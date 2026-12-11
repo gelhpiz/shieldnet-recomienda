@@ -36,8 +36,8 @@ details{background:var(--card);border:1px solid #1d2a44;border-radius:10px;paddi
   <div class="card">
     <div class="price">4,99 US$ <s>9,99 US$</s></div>
     <p style="margin:4px 0 0">Precio de lanzamiento · PDF de 12 páginas en español · descarga inmediata</p>
-    <a id="comprar" class="buy" href="#">Quiero blindar mis cuentas →</a>
-    <p class="note" id="nota">Pago seguro con PayPal o tarjeta. Recibes el PDF al momento en tu correo.</p>
+    <a id="comprar" class="buy" href="#" target="_blank" rel="noopener">Quiero blindar mis cuentas →</a>
+    <p class="note" id="nota">Pago seguro con PayPal o con tarjeta. Al pagar pasas directo a la descarga.</p>
   </div>
 
   <h2>Qué aprendes</h2>
@@ -56,14 +56,14 @@ details{background:var(--card);border:1px solid #1d2a44;border-radius:10px;paddi
 
   <h2>Preguntas frecuentes</h2>
   <details><summary>¿Tengo que comprar programas?</summary><p>No. Todo lo que recomienda la guía tiene una opción gratuita.</p></details>
-  <details><summary>¿Cómo la recibo?</summary><p>Al pagar se descarga al instante y te llega también a tu correo.</p></details>
+  <details><summary>¿Cómo la recibo?</summary><p>Al terminar el pago, PayPal te lleva a la página de descarga. Si tienes cualquier problema, escríbenos por Instagram a @shieldnetsec con el número de tu pago.</p></details>
   <details><summary>¿Y si no me sirve?</summary><p>Escríbeme en los 14 días siguientes a la compra y te devuelvo el dinero.</p></details>
 
   <p class="small">Creado por <a href="https://www.youtube.com/@ShieldNetSecurity">ShieldNet Security</a> · contenido educativo de ciberseguridad defensiva. · <a href="../">Más recursos</a></p>
 </main>
 <script>
 // Enlace de compra (Payhip). Mientras esté vacío, el botón se muestra como "próximamente".
-var ENLACE_COMPRA = "";
+var ENLACE_COMPRA = "https://www.paypal.com/ncp/payment/LVWUB3SHXHH2S";
 var b = document.getElementById("comprar");
 if (ENLACE_COMPRA) { b.href = ENLACE_COMPRA; }
 else { b.className = "buy off"; b.textContent = "Disponible muy pronto"; document.getElementById("nota").textContent = "Estamos terminando de activar el pago. Vuelve en unas horas."; }
