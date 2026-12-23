@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack de Laboratorios ShieldNet — Scripts, labs de Cisco y checklists</title>
+<meta name="description" content="Scripts comentados de Bash, PowerShell y Python, 3 laboratorios de Cisco y checklists de auditoría y rollback. Por ShieldNet Security.">
+<meta property="og:title" content="Pack de Laboratorios ShieldNet">
+<meta property="og:description" content="Lo que uso en mis labs, comentado línea a línea: hardening, auditoría de AD, backups de red, Cisco y FortiGate.">
+<style>
+:root{--bg:#0b1220;--card:#121b2e;--txt:#e6edf7;--mut:#9fb0c8;--acc:#22d3ee;--ok:#34d399}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 60px}
+.tag{color:var(--acc);letter-spacing:.14em;font-size:.8rem;font-weight:700}
+h1{font-size:clamp(2rem,6vw,2.7rem);line-height:1.1;margin:10px 0 12px}h1 span{color:var(--acc)}
+h2{font-size:1.3rem;margin:34px 0 8px}
+p,li{color:var(--mut)}
+.card{background:var(--card);border:1px solid #1d2a44;border-radius:14px;padding:16px 20px;margin:14px 0}
+.card b{color:var(--txt)}
+code{font-family:Consolas,monospace;color:#4ade80;font-size:.9em}
+ul.ok{list-style:none;padding:0}ul.ok li{padding-left:28px;position:relative;margin:8px 0}ul.ok li:before{content:"✔";position:absolute;left:0;color:var(--ok);font-weight:700}
+.precio{font-size:2.2rem;font-weight:800;color:var(--txt)}
+.buy{display:block;text-align:center;background:var(--acc);color:#04202a;font-weight:800;font-size:1.15rem;padding:16px;border-radius:12px;text-decoration:none;margin:18px 0 6px}
+.buy.off{background:#1d2a44;color:var(--mut);pointer-events:none}
+.small{font-size:.82rem;color:#7d8da6}
+table{width:100%;border-collapse:collapse;font-size:.92rem}td{border-bottom:1px solid #1d2a44;padding:8px 6px;vertical-align:top;color:var(--mut)}td:first-child{color:var(--txt);font-weight:600;white-space:nowrap}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="tag">SHIELDNET SECURITY · PACK v1.0</div>
+  <h1>Pack de <span>Laboratorios</span> ShieldNet</h1>
+  <p>Los scripts, configuraciones y checklists que uso en mis laboratorios de redes y Blue Team, <b style="color:#e6edf7">comentados línea a línea</b> y con su plan de vuelta atrás. Para estudiantes de CCNA y técnicos que quieren practicar como se trabaja de verdad.</p>
+
+  <div class="card">
+    <div class="precio" id="precio">9,99 US$</div>
+    <a class="buy off" id="comprar" href="#">Disponible muy pronto</a>
+    <p class="small">Descarga inmediata (ZIP de unos 0,5 MB) · Pago seguro con PayPal o tarjeta · Las actualizaciones del Pack te llegan sin coste.</p>
+  </div>
+
+  <h2>Qué incluye</h2>
+  <table>
+    <tr><td>5 scripts</td><td><code>hardening_ubuntu.sh</code> (con simulación y rollback) · <code>auditoria_ad.ps1</code> (solo lectura, informe HTML) · <code>backup_red_netmiko.py</code> (detecta cambios no autorizados) · base segura de <b>FortiGate</b> y de <b>Cisco IOS</b></td></tr>
+    <tr><td>3 laboratorios</td><td>VLANs y troncal 802.1Q · router-on-a-stick con DHCP · OSPF con tres routers y autenticación. Con diagrama, direccionamiento, configs listas para pegar y un ejercicio de «rómpelo y arréglalo»</td></tr>
+    <tr><td>2 checklists</td><td>Auditoría de servidor Linux (30 controles) · cambio de red con rollback para Cisco, FortiGate y Linux</td></tr>
+  </table>
+
+  <h2>Por qué es distinto</h2>
+  <ul class="ok">
+    <li>Todo está comentado: entiendes qué hace cada línea, no solo la copias.</li>
+    <li>Cada cambio trae su forma de deshacerlo: simulación, copia previa, <code>reload in</code>, <code>configure replace</code>, <code>--rollback</code>.</li>
+    <li>Pensado para tu laboratorio: Packet Tracer, GNS3, EVE-NG o una VM de Ubuntu.</li>
+    <li>Hecho por el canal ShieldNet Security: si te atascas, me escribes.</li>
+  </ul>
+
+  <h2>Para quién NO es</h2>
+  <p>Si buscas herramientas para entrar en sistemas ajenos, este no es tu pack. Todo está orientado a configurar, auditar y defender equipos que administras.</p>
+
+  <h2>Preguntas frecuentes</h2>
+  <div class="card"><b>¿Incluye archivos .pkt de Packet Tracer?</b><br>No: cada laboratorio trae el diagrama y la configuración de cada equipo. Montar la topología te lleva unos 5 minutos y te obliga a entender el cableado.</div>
+  <div class="card"><b>¿Qué necesito?</b><br>Packet Tracer (gratis con NetAcad) para los labs; una VM de Ubuntu Server para el hardening; Python 3 para el backup; un dominio de laboratorio con RSAT para la auditoría de AD.</div>
+  <div class="card"><b>¿Y si no me sirve?</b><br>Tienes 14 días para pedir la devolución.</div>
+
+  <p class="small">⚠️ Usa el contenido solo en tu laboratorio o en equipos que administras. · Licencia de uso personal: no se permite revender ni compartir el ZIP. · <a href="../apuntes/" style="color:#22d3ee">Apuntes gratis</a> · <a href="https://www.youtube.com/@ShieldNetSecurity" style="color:#22d3ee">YouTube</a></p>
+</main>
+</body>
+</html>
